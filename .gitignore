@@ -5,3 +5,5 @@
 .project
 .gradle
 .settings/
+config.bat
+node_modules
